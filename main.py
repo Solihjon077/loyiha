@@ -1,1 +1,1 @@
-print("Test uchun sinab ko'ryapman sana")
+print("Bu sinov tarmogidagi kod")
